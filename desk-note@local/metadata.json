@@ -1,0 +1,9 @@
+{
+    "uuid": "desk-note@local",
+    "name": "桌面便條",
+    "description": "點一下直接在桌面上輸入，點旁邊空白處結束",
+    "icon": "accessories-text-editor",
+    "version": "1.0",
+    "max-instances": "20",
+    "prevent-decorations": true
+}
