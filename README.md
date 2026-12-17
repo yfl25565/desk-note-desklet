@@ -36,3 +36,7 @@ cd desk-note-desklet
 ## 設定
 
 字體大小、寬度、高度、背景不透明度。
+
+## 授權
+
+[MIT](LICENSE)
